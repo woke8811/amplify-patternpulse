@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f5fb; color: #2d3436; }
+.app { min-height: 100vh; }
+
+.hero { background: linear-gradient(135deg, #6c5ce7 0%, #00b894 100%); color: #fff; padding: 44px 20px 36px; }
+.hero-inner { max-width: 1080px; margin: 0 auto; }
+.logo { font-size: 20px; font-weight: 800; letter-spacing: .5px; }
+.hero h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.15; margin: 14px 0 12px; }
+.tagline { font-size: 17px; line-height: 1.6; max-width: 720px; opacity: .95; }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.badges span { background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); padding: 6px 12px; border-radius: 999px; font-size: 13px; }
+
+.layout { max-width: 1080px; margin: -18px auto 0; padding: 0 16px; display: grid; grid-template-columns: 1fr 1.15fr; gap: 16px; position: relative; }
+@media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+
+.panel { background: #fff; border: 1px solid #e3e6f0; border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(45,52,54,.06); }
+.panel h2 { margin: 0 0 14px; font-size: 19px; }
+.panel h2.sub { margin-top: 26px; }
+.hint { font-size: 13.5px; color: #636e72; line-height: 1.55; }
+
+.preset-grid { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.preset { border: 1px solid #dfe3ee; background: #f8f9fd; border-radius: 999px; padding: 7px 13px; font-size: 13px; cursor: pointer; color: #2d3436; }
+.preset:hover { border-color: #6c5ce7; }
+.preset.active { background: #6c5ce7; color: #fff; border-color: #6c5ce7; }
+
+button.primary, button.secondary, button.ghost { border: none; border-radius: 10px; padding: 11px 18px; font-size: 15px; font-weight: 700; cursor: pointer; margin-right: 8px; margin-top: 4px; }
+button.primary { background: #6c5ce7; color: #fff; }
+button.primary:hover { background: #5a4bd1; }
+button.secondary { background: #00b894; color: #fff; }
+button.ghost { background: transparent; border: 1px solid #dfe3ee; color: #636e72; }
+
+textarea { width: 100%; border: 1px solid #dfe3ee; border-radius: 10px; padding: 10px; font-family: ui-monospace, monospace; font-size: 13px; resize: vertical; margin: 6px 0 8px; }
+.msg { font-size: 13px; color: #00b894; }
+
+.empty { border: 2px dashed #dfe3ee; border-radius: 12px; padding: 26px 18px; text-align: center; color: #636e72; }
+
+.result { display: flex; gap: 12px; border: 1px solid #eef0f7; border-radius: 12px; padding: 14px; margin-bottom: 12px; align-items: flex-start; }
+.rank { font-size: 20px; font-weight: 800; color: #6c5ce7; min-width: 34px; padding-top: 2px; }
+.result-main { flex: 1; min-width: 0; }
+.result-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin-bottom: 8px; }
+.ticker { font-weight: 800; font-size: 16px; }
+.name { color: #636e72; font-size: 14px; }
+.sector { background: #f0f1f8; border-radius: 6px; padding: 2px 8px; font-size: 12px; color: #636e72; }
+.custom-tag { background: #00b894; color: #fff; border-radius: 6px; padding: 2px 8px; font-size: 12px; }
+.result-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: #636e72; margin-top: 8px; }
+.score { text-align: center; min-width: 64px; }
+.score-num { font-size: 24px; font-weight: 800; color: #6c5ce7; }
+.score-label { font-size: 12px; color: #636e72; }
+.score-bar { height: 6px; background: #eef0f7; border-radius: 3px; margin-top: 6px; overflow: hidden; }
+.score-bar div { height: 100%; background: #6c5ce7; border-radius: 3px; }
+.disclaimer { font-size: 13px; color: #636e72; line-height: 1.55; background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 12px; }
+
+.how { max-width: 1080px; margin: 24px auto 0; padding: 0 16px 8px; }
+.how h2 { font-size: 20px; }
+.how ol { line-height: 1.7; font-size: 15px; color: #2d3436; }
+footer { max-width: 1080px; margin: 0 auto; padding: 18px 16px 36px; color: #636e72; font-size: 13px; line-height: 1.6; }
